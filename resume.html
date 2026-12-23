@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume — Revathi UB | Computer Science &amp; Engineering</title>
+    <meta
+      name="description"
+      content="Editorial resume of Revathi UB, B.E. Computer Science and Engineering student at Rajeev Institute of Technology, Hassan."
+    />
+    <meta property="og:title" content="Resume — Revathi UB" />
+    <meta
+      property="og:description"
+      content="Academic profile, technical skills, hackathon projects, and certifications of Revathi UB."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/editorial.css" />
+    <link rel="stylesheet" href="/src/styles/pages.css" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('revathi_portfolio_v1_theme');
+          var isDark = saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-wordmark">Revathi UB</a>
+
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="resume.html" class="nav-link is-active">Resume</a>
+          <a href="biodata.html" class="nav-link">Bio-data</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            class="theme-toggle-btn"
+            aria-label="Switch to dark theme"
+            aria-pressed="false"
+          >
+            <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+            <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2m-7.07-14.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.07 7.07 1.41-1.41m11.32-11.32 1.41-1.41" />
+            </svg>
+            <span class="theme-toggle-label">Dark</span>
+          </button>
+          <a href="#contact" class="btn-header">Get in Touch</a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-toggle-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" class="mobile-drawer">
+        <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+          <a href="index.html" class="mobile-nav-link">Home</a>
+          <a href="resume.html" class="mobile-nav-link is-active">Resume</a>
+          <a href="biodata.html" class="mobile-nav-link">Bio-data</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="page-toolbar no-print">
+      <div class="editorial-container toolbar-inner">
+        <div class="text-sm" style="color: var(--ink-muted);">
+          <span class="font-semibold" style="color: var(--ink-charcoal);">Editorial Resume</span>
+          <span aria-hidden="true"> · </span>
+          <span>Curriculum Vitae &amp; Technical Profile</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <button type="button" id="print-resume-btn" class="btn-ghost" aria-pressed="false">Print View</button>
+          <button type="button" id="download-resume-btn" class="btn-primary">DOWNLOAD RESUME</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="print-preview-bar" class="print-preview-bar" role="region" aria-label="Print View Controls">
+      <div class="editorial-container toolbar-inner">
+        <div class="text-sm font-medium">
+          <span class="font-mono-tabular text-xs mr-2" style="color: var(--accent-orange);">A4 Print View</span>
+          <span>Clean paper layout ready for saving or printing</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <button type="button" id="preview-browser-print" class="btn-ghost text-xs" style="color: #faf6f0; border-color: rgba(250,246,240,0.35);">
+            Browser Print
+          </button>
+          <button type="button" id="preview-download-pdf" class="btn-primary text-xs">
+            Save as PDF
+          </button>
+          <button type="button" id="exit-print-view-btn" class="btn-secondary text-xs">
+            Exit Print View
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <main class="editorial-container">
+      <article class="resume-sheet" aria-label="Curriculum Vitae">
+        <!-- Broadsheet Masthead -->
+        <header class="resume-masthead">
+          <div>
+            <div class="font-mono-tabular text-xs mb-2" style="color: var(--accent-burgundy-ink);">
+              CURRICULUM VITAE · ENGINEERING PORTFOLIO
+            </div>
+            <h1 id="res-name" class="font-display text-4xl sm:text-5xl font-extrabold m-0">
+              REVATHI UB
+            </h1>
+            <p id="res-role" class="text-lg font-semibold mt-2 mb-0" style="color: var(--accent-burgundy-ink);">
+              B.E. Computer Science &amp; Engineering Student
+            </p>
+          </div>
+          <div class="text-sm space-y-1 sm:text-right">
+            <div style="color: var(--ink-muted);">Rajeev Institute of Technology, Hassan</div>
+            <div class="font-mono-tabular text-xs" style="color: var(--ink-charcoal);">
+              Hassan &amp; K R Pete, Karnataka
+            </div>
+          </div>
+        </header>
+
+        <div class="resume-columns">
+          <!-- Left Structural Rail -->
+          <aside class="resume-rail">
+            <section class="resume-section">
+              <h2 class="resume-section-heading">EDUCATION</h2>
+              <div class="space-y-2">
+                <div id="res-degree" class="font-display font-bold text-base">
+                  Bachelor of Engineering – Computer Science and Engineering
+                </div>
+                <div id="res-college" class="text-sm" style="color: var(--ink-muted);">
+                  Rajeev Institute of Technology, Hassan
+                </div>
+                <div class="pt-2 space-y-1.5 text-sm">
+                  <div>
+                    <span class="font-mono-tabular text-xs" style="color: var(--ink-muted);">Graduation Year: </span>
+                    <span id="res-grad-year" data-editable-key="grad_year" class="font-mono-tabular font-semibold">
+                      2028
+                    </span>
+                  </div>
+                  <div>
+                    <span class="font-mono-tabular text-xs" style="color: var(--ink-muted);">CGPA: </span>
+                    <span id="res-cgpa" data-editable-key="cgpa" class="font-mono-tabular font-semibold">
+                      9.2
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="resume-section">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="resume-section-heading m-0">TECHNICAL SKILLS</h2>
+              </div>
+
+              <!-- Interactive Skill Filter Tabs -->
+              <div class="flex flex-wrap gap-1.5 mb-4 no-print" role="group" aria-label="Filter technical skills">
+                <button
+                  type="button"
+                  data-skill-filter="all"
+                  aria-pressed="true"
+                  class="skill-filter-btn is-active"
+                >
+                  All
+                </button>
+                <button
+                  type="button"
+                  data-skill-filter="programming"
+                  aria-pressed="false"
+                  class="skill-filter-btn"
+                >
+                  Code
+                </button>
+                <button
+                  type="button"
+                  data-skill-filter="web"
+                  aria-pressed="false"
+                  class="skill-filter-btn"
+                >
+                  Web
+                </button>
+                <button
+                  type="button"
+                  data-skill-filter="database"
+                  aria-pressed="false"
+                  class="skill-filter-btn"
+                >
+                  SQL
+                </button>
+                <button
+                  type="button"
+                  data-skill-filter="tools"
+                  aria-pressed="false"
+                  class="skill-filter-btn"
+                >
+                  Tools
+                </button>
+              </div>
+
+              <div class="skill-group" data-skill-category="programming">
+                <div class="skill-group-label">Programming</div>
+                <div class="skill-group-items" data-editable-key="skill_prog">
+                  Python, Java, C
+                </div>
+              </div>
+              <div class="skill-group" data-skill-category="web">
+                <div class="skill-group-label">Web Technologies</div>
+                <div class="skill-group-items" data-editable-key="skill_web">
+                  HTML, CSS, JavaScript
+                </div>
+              </div>
+              <div class="skill-group" data-skill-category="database">
+                <div class="skill-group-label">Database</div>
+                <div class="skill-group-items" data-editable-key="skill_db">
+                  SQL
+                </div>
+              </div>
+              <div class="skill-group mb-0" data-skill-category="tools">
+                <div class="skill-group-label">Tools</div>
+                <div class="skill-group-items" data-editable-key="skill_tools">
+                  VS Code, Git and GitHub
+                </div>
+              </div>
+            </section>
+
+            <section class="resume-section">
+              <h2 class="resume-section-heading">AREAS OF INTEREST</h2>
+              <p id="res-interests" data-editable-key="interests" class="text-sm leading-relaxed m-0" style="color: var(--ink-muted);">
+                Artificial Intelligence, Software Development, Web Technologies and Problem Solving.
+              </p>
+            </section>
+
+            <section class="resume-section" id="contact">
+              <h2 class="resume-section-heading">CONTACT</h2>
+              <dl class="space-y-3 text-sm m-0">
+                <div>
+                  <dt class="font-mono-tabular text-xs" style="color: var(--ink-muted);">Email</dt>
+                  <dd class="m-0 font-medium">
+                    <a
+                      id="res-email"
+                      href="mailto:revathiub05@gmail.com"
+                     
+                      data-editable-key="email"
+                      data-sync-mailto="true"
+                      style="color: var(--ink-charcoal);"
+                    >
+                      revathiub05@gmail.com
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt class="font-mono-tabular text-xs" style="color: var(--ink-muted);">Phone</dt>
+                  <dd
+                    id="res-phone"
+                    class="m-0 font-mono-tabular font-medium"
+                  >
+                    9900118513
+                  </dd>
+                </div>
+                <div>
+                  <dt class="font-mono-tabular text-xs" style="color: var(--ink-muted);">LinkedIn</dt>
+                  <dd
+                    id="res-linkedin"
+                   
+                    data-editable-key="linkedin"
+                    class="m-0 font-medium break-all"
+                  >
+                    www.linkedin.com/in/revathi-ub-6b6783378
+                  </dd>
+                </div>
+                <div>
+                  <dt class="font-mono-tabular text-xs" style="color: var(--ink-muted);">GitHub</dt>
+                  <dd
+                    id="res-github"
+                   
+                    data-editable-key="github"
+                    class="m-0 font-medium break-all"
+                  >
+                    https://github.com/revathiub
+                  </dd>
+                </div>
+              </dl>
+            </section>
+          </aside>
+
+          <!-- Main Editorial Column -->
+          <div class="resume-main">
+            <section class="resume-section">
+              <h2 class="resume-section-heading">PROFILE</h2>
+              <p
+                id="res-profile"
+               
+                data-editable-key="profile"
+                data-multiline="true"
+                class="text-base leading-relaxed m-0"
+              >
+                B.E. Computer Science and Engineering student at Rajeev Institute of Technology,
+                Hassan, interested in software development, Artificial Intelligence and emerging
+                technologies.
+              </p>
+            </section>
+
+            <section class="resume-section">
+              <h2 class="resume-section-heading">PROJECTS</h2>
+              <div class="space-y-6">
+                <article class="resume-project-item">
+                  <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+                    <h3 class="resume-project-title font-display text-lg font-bold m-0">
+                      1. Annadata – Smart Farming Application
+                    </h3>
+                    <span class="resume-project-meta font-mono-tabular text-xs" style="color: var(--accent-burgundy-ink);">
+                      Vishwakarma Hackathon
+                    </span>
+                  </div>
+                  <p
+                    class="resume-project-desc text-sm leading-relaxed m-0"
+                   
+                    data-editable-key="proj_annadata"
+                    data-multiline="true"
+                    style="color: var(--ink-muted);"
+                  >
+                    Developed a smart farming application prototype for the Vishwakarma Hackathon aimed at
+                    helping farmers access structured crop guidance, agricultural insights, and resource
+                    planning support through an intuitive interface.
+                  </p>
+                </article>
+
+                <article class="resume-project-item">
+                  <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+                    <h3 class="resume-project-title font-display text-lg font-bold m-0">
+                      2. Web-Based REST API Client and Collection Runner
+                    </h3>
+                    <span class="resume-project-meta font-mono-tabular text-xs" style="color: var(--accent-burgundy-ink);">
+                      Avishkar Hackathon
+                    </span>
+                  </div>
+                  <p
+                    class="resume-project-desc text-sm leading-relaxed m-0"
+                   
+                    data-editable-key="proj_rest"
+                    data-multiline="true"
+                    style="color: var(--ink-muted);"
+                  >
+                    Built a browser-based REST API client and collection runner during the Avishkar
+                    Hackathon, enabling developers to construct HTTP requests, inspect response
+                    payloads, and run grouped endpoint collections sequentially.
+                  </p>
+                </article>
+
+                <article class="resume-project-item">
+                  <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+                    <h3 class="resume-project-title font-display text-lg font-bold m-0">
+                      3. AI-Based Lecture Transcription and Study Tracker
+                    </h3>
+                    <span class="resume-project-meta font-mono-tabular text-xs" style="color: var(--accent-burgundy-ink);">
+                      Mini Project
+                    </span>
+                  </div>
+                  <p
+                    class="resume-project-desc text-sm leading-relaxed m-0"
+                   
+                    data-editable-key="proj_lecture"
+                    data-multiline="true"
+                    style="color: var(--ink-muted);"
+                  >
+                    Designed an academic mini project combining automated lecture transcription with a
+                    structured study tracker so students can organize spoken notes and monitor topic-by-topic
+                    revision progress.
+                  </p>
+                </article>
+              </div>
+            </section>
+
+            <section class="resume-section">
+              <h2 class="resume-section-heading">CERTIFICATIONS &amp; ACHIEVEMENTS</h2>
+              <ul class="list-none p-0 m-0 space-y-3 text-sm">
+                <li class="resume-cert-item pb-3 border-b border-black/10 dark:border-white/15" data-editable-key="cert_1">
+                  IBM SkillsBuild – AI Literacy and related AI learning courses.
+                </li>
+                <li class="resume-cert-item pb-3 border-b border-black/10 dark:border-white/15" data-editable-key="cert_2">
+                  Generative AI certification – SkillUp.
+                </li>
+                <li class="resume-cert-item pb-3 border-b border-black/10 dark:border-white/15" data-editable-key="cert_3">
+                  Samshodhana 2025 Fellowship badge.
+                </li>
+                <li class="resume-cert-item" data-editable-key="cert_4">
+                  Participation in hackathons and technical activities (Vishwakarma Hackathon, Avishkar Hackathon).
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="editorial-container">
+        <div class="footer-grid">
+          <div>
+            <div class="font-display text-2xl font-bold mb-2">Revathi UB</div>
+            <p class="text-sm max-w-md m-0" style="color: rgba(250, 246, 240, 0.78);">
+              B.E. Computer Science and Engineering · Rajeev Institute of Technology, Hassan.
+            </p>
+          </div>
+          <div>
+            <h4 class="footer-heading">Direct Contact</h4>
+            <p class="text-sm m-0">
+              <a href="mailto:revathiub05@gmail.com" class="footer-link">revathiub05@gmail.com</a>
+            </p>
+          </div>
+          <div>
+            <h4 class="footer-heading">Navigation</h4>
+            <div class="flex gap-5 text-sm">
+              <a href="index.html" class="footer-link">Home</a>
+              <a href="resume.html" class="footer-link">Resume</a>
+              <a href="biodata.html" class="footer-link">Bio-data</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 Revathi UB</span>
+          <span>Editorial Resume · PDF Ready</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/scripts/resume.ts"></script>
+  </body>
+</html>

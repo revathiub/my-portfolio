@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Revathi UB — Digital Identity &amp; Portfolio</title>
+    <meta
+      name="description"
+      content="Personal digital identity magazine, editorial resume, and structured bio-data for Revathi UB, B.E. Computer Science &amp; Engineering student at Rajeev Institute of Technology, Hassan."
+    />
+    <meta property="og:title" content="Revathi UB — Digital Identity &amp; Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal digital identity magazine, editorial resume, and structured bio-data for Revathi UB, B.E. Computer Science &amp; Engineering student at Rajeev Institute of Technology, Hassan."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/editorial.css" />
+    <link rel="stylesheet" href="/src/styles/pages.css" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('revathi_portfolio_v1_theme');
+          var isDark = saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-wordmark">Revathi UB</a>
+
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link is-active">Home</a>
+          <a href="resume.html" class="nav-link">Resume</a>
+          <a href="biodata.html" class="nav-link">Bio-data</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            class="theme-toggle-btn"
+            aria-label="Switch to dark theme"
+            aria-pressed="false"
+          >
+            <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+            <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2m-7.07-14.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.07 7.07 1.41-1.41m11.32-11.32 1.41-1.41" />
+            </svg>
+            <span class="theme-toggle-label">Dark</span>
+          </button>
+          <a href="#contact" class="btn-header">Get in Touch</a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-toggle-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" class="mobile-drawer">
+        <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+          <a href="index.html" class="mobile-nav-link is-active">Home</a>
+          <a href="resume.html" class="mobile-nav-link">Resume</a>
+          <a href="biodata.html" class="mobile-nav-link">Bio-data</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Editorial Cover -->
+      <section class="hero-editorial">
+        <div class="editorial-container">
+          <div class="hero-split">
+            <div class="flex flex-col justify-between">
+              <div>
+                <p class="hero-kicker">HELLO, I'M</p>
+                <h1 class="hero-name">REVATHI UB</h1>
+                <p class="hero-role">Computer Science &amp; Engineering Student</p>
+                <blockquote class="hero-quote">
+                  &ldquo;Curious mind. Creative thinker. Future-focused learner.&rdquo;
+                </blockquote>
+                <p class="hero-intro">
+                  I am a Computer Science and Engineering student at Rajeev Institute of Technology,
+                  Hassan, passionate about technology, problem-solving and exploring the possibilities
+                  of Artificial Intelligence. I enjoy learning new technologies, building projects and
+                  continuously developing my technical skills.
+                </p>
+              </div>
+
+              <div class="hero-cta-row">
+                <a href="resume.html" class="btn-primary">EXPLORE MY RESUME</a>
+                <a href="biodata.html" class="btn-secondary">VIEW BIO-DATA</a>
+              </div>
+            </div>
+
+            <div class="portrait-stage">
+              <div class="media-frame portrait-frame">
+                <img
+                  id="profile-portrait-img"
+                  src="./src/assets/images/revt.jpg"
+                  data-default-src="./src/assets/images/revt.jpg"
+                  data-fallback-title="Revathi UB Portrait"
+                  alt="Editorial portrait of Revathi UB, Computer Science and Engineering student"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="portrait-caption-bar">
+                <span class="font-mono-tabular text-xs" style="color: var(--ink-muted);">
+                  Portrait · RIT Hassan
+                </span>
+                <span class="font-mono-tabular text-xs" style="color: var(--accent-burgundy-ink);">
+                  B.E. Computer Science &amp; Engineering
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-Width Institutional Metadata Row -->
+          <div class="hero-meta-strip">
+            <div class="meta-cell">
+              <div class="meta-cell-label">Institution</div>
+              <div class="meta-cell-value">Rajeev Institute of Technology, Hassan</div>
+            </div>
+            <div class="meta-cell">
+              <div class="meta-cell-label">Degree Program</div>
+              <div class="meta-cell-value">B.E. Computer Science &amp; Engineering</div>
+            </div>
+            <div class="meta-cell">
+              <div class="meta-cell-label">Fellowship</div>
+              <div class="meta-cell-value">Samshodhana 2025 Fellow</div>
+            </div>
+            <div class="meta-cell">
+              <div class="meta-cell-label">Academic Standing</div>
+              <div class="meta-cell-value tabular-nums">3rd Year · CGPA 9.2</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Animated Scrolling Marquee Ribbon -->
+      <div class="marquee-strip" aria-label="Areas of technical exploration">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Python Programming</span>
+            <span class="marquee-sep" aria-hidden="true">/</span>
+            <span>Artificial Intelligence</span>
+            <span class="marquee-sep" aria-hidden="true">/</span>
+            <span>Machine Learning</span>
+            <span class="marquee-sep" aria-hidden="true">/</span>
+            <span>Web Development</span>
+            <span class="marquee-sep" aria-hidden="true">/</span>
+            <span>SQL &amp; Database Management</span>
+            <span class="marquee-sep" aria-hidden="true">/</span>
+            <span>Problem Solving</span>
+            <span class="marquee-sep" aria-hidden="true">/</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>Python Programming</span>
+            <span class="marquee-sep">/</span>
+            <span>Artificial Intelligence</span>
+            <span class="marquee-sep">/</span>
+            <span>Machine Learning</span>
+            <span class="marquee-sep">/</span>
+            <span>Web Development</span>
+            <span class="marquee-sep">/</span>
+            <span>SQL &amp; Database Management</span>
+            <span class="marquee-sep">/</span>
+            <span>Problem Solving</span>
+            <span class="marquee-sep">/</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 01: About Me & Technology Visual -->
+      <section class="section-block" id="about">
+        <div class="editorial-container">
+          <div class="section-header-row">
+            <div>
+              <span class="section-index">01. Editorial Profile</span>
+              <h2 class="section-title mt-1">About Me</h2>
+            </div>
+            <p class="section-subtitle">Academic journey, curiosity, and engineering perspective</p>
+          </div>
+
+          <div class="about-grid">
+            <div class="flex flex-col justify-between gap-6">
+              <div class="space-y-5 text-base leading-relaxed" style="color: var(--ink-charcoal);">
+                <p class="text-xl font-medium leading-snug" style="font-family: var(--font-display);">
+                  Currently pursuing my Bachelor of Engineering in Computer Science and Engineering at
+                  Rajeev Institute of Technology, Hassan, I approach software development as both an
+                  analytical discipline and a creative craft.
+                </p>
+                <p style="color: var(--ink-muted);">
+                  From K R Pete Town in Mandya district to engineering classrooms and hackathon floors,
+                  my learning has been shaped by a steady habit of asking how systems work beneath the
+                  surface—whether that means structuring clean relational queries, building browser-based
+                  developer tools, or experimenting with Artificial Intelligence workflows.
+                </p>
+                <p style="color: var(--ink-muted);">
+                  Alongside coursework, I actively participate in technical hackathons such as
+                  Vishwakarma and Avishkar, pursue verified AI credentials through IBM
+                  SkillsBuild and SkillUp, and serve as a Samshodhana 2025 Fellow. Outside of code,
+                  drawing, dancing, and exploring new places keep my perspective fresh and expressive.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-black/15 dark:border-white/15">
+                <div class="p-4" style="background-color: var(--bg-paper); border: 1px solid var(--border-hairline);">
+                  <div class="font-mono-tabular text-xs mb-1" style="color: var(--accent-burgundy-ink);">
+                    Core Strengths
+                  </div>
+                  <div class="font-display font-bold text-base">Communication &amp; Confident Speaking</div>
+                </div>
+                <div class="p-4" style="background-color: var(--bg-paper); border: 1px solid var(--border-hairline);">
+                  <div class="font-mono-tabular text-xs mb-1" style="color: var(--accent-burgundy-ink);">
+                    Primary Focus
+                  </div>
+                  <div class="font-display font-bold text-base">AI, Software &amp; Web Engineering</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="innovation-card">
+              <div class="media-frame innovation-media">
+                <img
+                  src="./src/assets/images/tech_innovation_visual_1796296155870.jpg"
+                  data-fallback-title="Technology and Innovation"
+                  alt="Neo-Brutalist geometric sculpture symbolizing artificial intelligence and software architecture"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="innovation-caption">
+                <div class="font-mono-tabular text-xs mb-1" style="color: var(--accent-orange);">
+                  Visual Study · Technology &amp; Innovation
+                </div>
+                <p class="text-sm m-0" style="color: var(--ink-muted);">
+                  Where structured logic meets creative inquiry—connecting foundational programming,
+                  data modeling, and intelligent systems.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 02: What I'm Exploring -->
+      <section class="section-block" id="exploring" style="background-color: var(--bg-paper);">
+        <div class="editorial-container">
+          <div class="section-header-row">
+            <div>
+              <span class="section-index">02. Active Curriculum</span>
+              <h2 class="section-title mt-1">What I'm Exploring</h2>
+            </div>
+            <p class="section-subtitle">Select any domain to inspect tools and project context</p>
+          </div>
+
+          <div class="exploring-layout">
+            <div class="exploring-list" role="tablist" aria-label="Domains of exploration">
+              <button
+                type="button"
+                class="explore-tab-btn is-active"
+                role="tab"
+                aria-selected="true"
+                data-explore-key="python"
+              >
+                <span class="explore-tab-title">Python Programming</span>
+                <span class="explore-tab-index">01</span>
+              </button>
+              <button
+                type="button"
+                class="explore-tab-btn"
+                role="tab"
+                aria-selected="false"
+                data-explore-key="ai"
+              >
+                <span class="explore-tab-title">Artificial Intelligence</span>
+                <span class="explore-tab-index">02</span>
+              </button>
+              <button
+                type="button"
+                class="explore-tab-btn"
+                role="tab"
+                aria-selected="false"
+                data-explore-key="ml"
+              >
+                <span class="explore-tab-title">Machine Learning</span>
+                <span class="explore-tab-index">03</span>
+              </button>
+              <button
+                type="button"
+                class="explore-tab-btn"
+                role="tab"
+                aria-selected="false"
+                data-explore-key="web"
+              >
+                <span class="explore-tab-title">Web Development</span>
+                <span class="explore-tab-index">04</span>
+              </button>
+              <button
+                type="button"
+                class="explore-tab-btn"
+                role="tab"
+                aria-selected="false"
+                data-explore-key="sql"
+              >
+                <span class="explore-tab-title">SQL and Database Management</span>
+                <span class="explore-tab-index">05</span>
+              </button>
+            </div>
+
+            <div id="explore-detail-panel" class="explore-detail-panel" role="tabpanel">
+              <div id="explore-detail-index" class="font-mono-tabular text-xs mb-2" style="color: var(--accent-orange);">
+                01 / Focus Area
+              </div>
+              <h3 id="explore-detail-title" class="font-display text-2xl font-bold mb-1">
+                Python Programming
+              </h3>
+              <p id="explore-detail-focus" class="text-sm font-semibold mb-4" style="color: var(--accent-burgundy-ink);">
+                Core Problem Solving &amp; Automation
+              </p>
+              <p id="explore-detail-summary" class="text-base leading-relaxed mb-6" style="color: var(--ink-muted);">
+                Writing clean, readable Python scripts for algorithmic problem solving, data processing
+                pipelines, and rapid backend prototyping.
+              </p>
+              <div class="pt-4 border-t border-black/15 dark:border-white/15 space-y-2 text-sm">
+                <div>
+                  <span class="font-semibold">Foundations:</span>
+                  <span id="explore-detail-tools" style="color: var(--ink-muted);">
+                    Python · Data Structures · Modular Scripting
+                  </span>
+                </div>
+                <div>
+                  <span class="font-semibold">Applied Context:</span>
+                  <span id="explore-detail-app" style="color: var(--ink-muted);">
+                    Applied across AI coursework, transcription pipelines, and hackathon prototypes.
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 03: My Journey Timeline -->
+      <section class="section-block" id="journey">
+        <div class="editorial-container">
+          <div class="section-header-row">
+            <div>
+              <span class="section-index">03. Learning Chronicle</span>
+              <h2 class="section-title mt-1">My Journey</h2>
+            </div>
+            <p class="section-subtitle">Milestones from foundational programming to applied AI</p>
+          </div>
+
+          <div class="timeline-grid">
+            <article class="timeline-card">
+              <div>
+                <div class="timeline-step-num">Phase 01 · Foundations</div>
+                <h3 class="font-display text-xl font-bold mb-2">
+                  Computer Science Core
+                </h3>
+                <p class="text-sm leading-relaxed" style="color: var(--ink-muted);">
+                  Entered B.E. Computer Science &amp; Engineering at Rajeev Institute of Technology,
+                  Hassan, building core programming fluency in C, Java, and Python alongside logic design.
+                </p>
+              </div>
+              <div class="pt-4 mt-4 border-t border-black/10 dark:border-white/15 text-xs font-mono-tabular" style="color: var(--ink-muted);">
+                C · Java · Python
+              </div>
+            </article>
+
+            <article class="timeline-card">
+              <div>
+                <div class="timeline-step-num">Phase 02 · Web &amp; Data</div>
+                <h3 class="font-display text-xl font-bold mb-2">
+                  Web Interfaces &amp; SQL
+                </h3>
+                <p class="text-sm leading-relaxed" style="color: var(--ink-muted);">
+                  Expanded into front-end engineering with HTML, CSS, and JavaScript, paired with
+                  relational database modeling in SQL and disciplined version control using Git and GitHub.
+                </p>
+              </div>
+              <div class="pt-4 mt-4 border-t border-black/10 dark:border-white/15 text-xs font-mono-tabular" style="color: var(--ink-muted);">
+                HTML · CSS · JS · SQL · Git
+              </div>
+            </article>
+
+            <article class="timeline-card">
+              <div>
+                <div class="timeline-step-num">Phase 03 · Hackathons</div>
+                <h3 class="font-display text-xl font-bold mb-2">
+                  Collaborative Prototyping
+                </h3>
+                <p class="text-sm leading-relaxed" style="color: var(--ink-muted);">
+                  Built real-world problem prototypes at Vishwakarma Hackathon (Annadata Smart Farming)
+                  and Avishkar Hackathon (Web-Based REST API Client and Collection Runner).
+                </p>
+              </div>
+              <div class="pt-4 mt-4 border-t border-black/10 dark:border-white/15 text-xs font-mono-tabular" style="color: var(--ink-muted);">
+                Vishwakarma · Avishkar
+              </div>
+            </article>
+
+            <article class="timeline-card">
+              <div>
+                <div class="timeline-step-num">Phase 04 · AI &amp; Fellowship</div>
+                <h3 class="font-display text-xl font-bold mb-2">
+                  Applied AI &amp; Samshodhana 2025
+                </h3>
+                <p class="text-sm leading-relaxed" style="color: var(--ink-muted);">
+                  Earned IBM SkillsBuild AI Literacy and SkillUp Generative AI certifications, received
+                  the Samshodhana 2025 Fellowship badge, and built an AI Lecture Transcription mini project.
+                </p>
+              </div>
+              <div class="pt-4 mt-4 border-t border-black/10 dark:border-white/15 text-xs font-mono-tabular" style="color: var(--ink-muted);">
+                IBM SkillsBuild · SkillUp · 3rd Year
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 04: Projects & Activities -->
+      <section class="section-block" id="projects" style="background-color: var(--bg-paper);">
+        <div class="editorial-container">
+          <div class="section-header-row">
+            <div>
+              <span class="section-index">04. Selected Works</span>
+              <h2 class="section-title mt-1">Projects &amp; Activities</h2>
+            </div>
+            <p class="section-subtitle">Hackathon builds and academic engineering prototypes</p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="media-frame project-thumb">
+                <img
+                  src="./src/assets/images/project_annadata_farming_1796296156753.jpg"
+                  data-fallback-title="Annadata Smart Farming"
+                  alt="Editorial architectural view of terraced agricultural farmland representing Annadata Smart Farming Application"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-meta-line">Vishwakarma Hackathon · Smart Agriculture</div>
+                <h3 class="project-title">Annadata – Smart Farming Application</h3>
+                <p class="project-desc">
+                  A smart agriculture application designed to assist farmers with structured crop
+                  insights, resource planning, and approachable digital advisory tools.
+                </p>
+                <div class="pt-3">
+                  <button
+                    type="button"
+                    class="btn-secondary open-project-modal w-full"
+                    data-project-id="annadata"
+                  >
+                    Read Case Brief
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="media-frame project-thumb">
+                <img
+                  src="./src/assets/images/project_rest_api_client_1796296156390.jpg"
+                  data-fallback-title="Web REST API Client"
+                  alt="Modular anodized aluminum pipeline blocks representing Web-Based REST API Client and Collection Runner"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-meta-line">Avishkar Hackathon · Developer Tool</div>
+                <h3 class="project-title">Web-Based REST API Client and Collection Runner</h3>
+                <p class="project-desc">
+                  Browser-based API testing utility enabling developers to craft HTTP requests, inspect
+                  structured payloads, and execute saved endpoint collections cleanly.
+                </p>
+                <div class="pt-3">
+                  <a
+                    href="https://github.com/revathiub/RelayAPI-Integrated"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-secondary w-full"
+                  >
+                    Read Case Brief
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="media-frame project-thumb">
+                <img
+                  src="./src/assets/images/project_lecture_ai_study_1796296157520.jpg"
+                  data-fallback-title="AI Lecture Transcription"
+                  alt="Engineering notebook and brass acoustic waveform representing AI-Based Lecture Transcription and Study Tracker"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-meta-line">Mini Project · Artificial Intelligence</div>
+                <h3 class="project-title">AI-Based Lecture Transcription and Study Tracker</h3>
+                <p class="project-desc">
+                  Academic mini project converting lecture audio into organized study transcripts while
+                  helping students monitor subject-wise revision milestones.
+                </p>
+                <div class="pt-3">
+                  <button
+                    type="button"
+                    class="btn-secondary open-project-modal w-full"
+                    data-project-id="lectureai"
+                  >
+                    Read Case Brief
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Project Detail Modal -->
+    <div
+      id="project-modal-backdrop"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="modal-project-title"
+    >
+      <div class="modal-sheet">
+        <div class="modal-head">
+          <div>
+            <div id="modal-project-context" class="font-mono-tabular text-xs" style="color: var(--accent-burgundy-ink);">
+              Project Brief
+            </div>
+            <h3 id="modal-project-title" class="font-display text-xl font-bold m-0">
+              Project Title
+            </h3>
+          </div>
+          <button type="button" id="modal-close-btn" class="modal-close-btn" aria-label="Close modal">
+            ✕
+          </button>
+        </div>
+        <div class="p-6 space-y-5">
+          <div class="media-frame" style="aspect-ratio: 16 / 9;">
+            <img id="modal-project-img" src="" alt="" referrerpolicy="no-referrer" />
+          </div>
+          <p id="modal-project-overview" class="text-base leading-relaxed" style="color: var(--ink-charcoal);"></p>
+          <div>
+            <div class="font-mono-tabular text-xs mb-2" style="color: var(--accent-burgundy-ink);">
+              Engineering Highlights
+            </div>
+            <ul id="modal-project-highlights" class="list-none p-0 m-0 text-sm" style="color: var(--ink-muted);"></ul>
+          </div>
+          <div class="pt-3 border-t border-black/15 dark:border-white/15 text-sm">
+            <span class="font-semibold">Technologies:</span>
+            <span id="modal-project-stack" class="font-mono-tabular text-xs" style="color: var(--ink-muted);"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer" id="contact">
+      <div class="editorial-container">
+        <div class="footer-grid">
+          <div>
+            <div class="font-display text-2xl font-bold mb-2">Revathi UB</div>
+            <p class="text-sm max-w-md m-0" style="color: rgba(250, 246, 240, 0.78);">
+              B.E. Computer Science and Engineering student at Rajeev Institute of Technology, Hassan.
+              Exploring software engineering, Artificial Intelligence, and purposeful web systems.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Contact Details</h4>
+            <ul class="list-none p-0 m-0 space-y-2 text-sm">
+              <li>
+                <a href="mailto:revathiub05@gmail.com" class="footer-link">revathiub05@gmail.com</a>
+              </li>
+              <li style="color: rgba(250, 246, 240, 0.78);">Hassan &amp; K R Pete, Karnataka</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Portfolio &amp; Social</h4>
+            <ul class="list-none p-0 m-0 space-y-2 text-sm">
+              <li><a href="resume.html" class="footer-link">Editorial Resume</a></li>
+              <li><a href="biodata.html" class="footer-link">Personal Bio-data</a></li>
+              <li>
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-link">
+                  LinkedIn Profile
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-link">
+                  GitHub Repositories
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Revathi UB · Digital Identity Magazine</span>
+          <span>Home · Resume · Bio-data</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/scripts/home.ts"></script>
+  </body>
+</html>

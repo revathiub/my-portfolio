@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bio-data — Revathi UB | Personal Bio-data</title>
+    <meta
+      name="description"
+      content="Structured personal bio-data and educational qualifications of Revathi UB."
+    />
+    <meta property="og:title" content="Bio-data — Revathi UB" />
+    <meta
+      property="og:description"
+      content="Personal particulars, educational qualifications, interests, and strengths of Revathi UB."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/editorial.css" />
+    <link rel="stylesheet" href="/src/styles/pages.css" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('revathi_portfolio_v1_theme');
+          var isDark = saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-wordmark">Revathi UB</a>
+
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="resume.html" class="nav-link">Resume</a>
+          <a href="biodata.html" class="nav-link is-active">Bio-data</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            class="theme-toggle-btn"
+            aria-label="Switch to dark theme"
+            aria-pressed="false"
+          >
+            <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+            <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2m-7.07-14.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.07 7.07 1.41-1.41m11.32-11.32 1.41-1.41" />
+            </svg>
+            <span class="theme-toggle-label">Dark</span>
+          </button>
+          <a href="#contact" class="btn-header">Get in Touch</a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-toggle-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" class="mobile-drawer">
+        <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+          <a href="index.html" class="mobile-nav-link">Home</a>
+          <a href="resume.html" class="mobile-nav-link">Resume</a>
+          <a href="biodata.html" class="mobile-nav-link is-active">Bio-data</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="biodata-hero">
+      <div class="editorial-container flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <div class="font-mono-tabular text-xs mb-2" style="color: var(--accent-burgundy-ink);">
+            STRUCTURED PERSONAL BIO-DATA
+          </div>
+          <h1 class="font-display text-4xl sm:text-5xl font-extrabold m-0">BIO-DATA</h1>
+          <p class="text-base mt-2 mb-0" style="color: var(--ink-muted);">
+            Structured personal particulars, educational qualifications, interests, and strengths.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 no-print">
+          <button type="button" id="download-biodata-btn" class="btn-primary">Download Bio-data PDF</button>
+        </div>
+      </div>
+    </section>
+
+    <main class="editorial-container">
+      <div class="biodata-grid">
+        <!-- Card 1: Core Personal Identity -->
+        <section class="dossier-card" aria-labelledby="personal-info-heading">
+          <div class="flex items-baseline justify-between mb-4">
+            <h2 id="personal-info-heading" class="font-display text-xl font-bold m-0">
+              01. Personal Particulars
+            </h2>
+            <span class="font-mono-tabular text-xs" style="color: var(--accent-burgundy-ink);">Bio-data</span>
+          </div>
+
+          <div class="dossier-list">
+            <div class="dossier-row">
+              <span class="dossier-label">Full Name</span>
+              <span class="dossier-value" data-editable-key="full_name">Revathi UB</span>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-label">Date of Birth</span>
+              <span class="dossier-value font-mono-tabular" data-editable-key="dob">08-06-2006</span>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-label">Gender</span>
+              <span class="dossier-value" data-editable-key="gender">Female</span>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-label">Nationality</span>
+              <span class="dossier-value" data-editable-key="nationality">Indian</span>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-label">Languages Known</span>
+              <span class="dossier-value" data-editable-key="languages">
+                Kannada, English and Hindi
+              </span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Card 2: Contact & Residence -->
+        <section class="dossier-card" id="contact" aria-labelledby="contact-info-heading">
+          <div class="flex items-baseline justify-between mb-4">
+            <h2 id="contact-info-heading" class="font-display text-xl font-bold m-0">
+              02. Address &amp; Contact
+            </h2>
+            <span class="font-mono-tabular text-xs" style="color: var(--accent-burgundy-ink);">Bio-data</span>
+          </div>
+
+          <div class="dossier-list">
+            <div class="dossier-row">
+              <span class="dossier-label">Address</span>
+              <span class="dossier-value" data-editable-key="address" data-multiline="true">
+                K R Pete Town, Mandya district, Karnataka
+              </span>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-label">Email</span>
+              <span class="dossier-value">
+                <a
+                  href="mailto:revathiub05@gmail.com"
+                 
+                  data-editable-key="email"
+                  data-sync-mailto="true"
+                  style="color: var(--ink-charcoal);"
+                >
+                  revathiub05@gmail.com
+                </a>
+              </span>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-label">Phone Number</span>
+              <span class="dossier-value font-mono-tabular">
+                9900118513
+              </span>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-label">Current Institution</span>
+              <span class="dossier-value" data-editable-key="institution">
+                Rajeev Institute of Technology, Hassan
+              </span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Full-Width Card: Educational Qualifications Table -->
+        <section class="dossier-card dossier-card-full" aria-labelledby="education-table-heading">
+          <div class="mb-5">
+            <h2 id="education-table-heading" class="font-display text-xl font-bold m-0">
+              03. Educational Qualifications
+            </h2>
+            <p class="text-sm m-0 mt-1" style="color: var(--ink-muted);">
+              Academic credentials and standing.
+            </p>
+          </div>
+
+          <div class="table-scroll">
+            <table class="qual-table">
+              <thead>
+                <tr>
+                  <th scope="col">Qualification</th>
+                  <th scope="col">Institution</th>
+                  <th scope="col">Year</th>
+                  <th scope="col">Percentage/CGPA</th>
+                </tr>
+              </thead>
+              <tbody id="qual-table-body">
+                <tr>
+                  <td data-col="qualification" class="font-semibold">SSLC</td>
+                  <td data-col="institution">Acharya Vidya Shale</td>
+                  <td data-col="year" class="tabular-nums">2022</td>
+                  <td data-col="score" class="font-mono-tabular font-semibold">99.67%</td>
+                </tr>
+                <tr>
+                  <td data-col="qualification" class="font-semibold">2nd PUC</td>
+                  <td data-col="institution">Narayana PU College</td>
+                  <td data-col="year" class="tabular-nums">2024</td>
+                  <td data-col="score" class="font-mono-tabular font-semibold">90%</td>
+                </tr>
+                <tr>
+                  <td data-col="qualification" class="font-semibold">Pursuing BE</td>
+                  <td data-col="institution">Rajeev Institute Of Technology</td>
+                  <td data-col="year" class="tabular-nums">3rd year</td>
+                  <td data-col="score" class="font-mono-tabular font-semibold">9.2</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Card 4: Personal Interests -->
+        <section class="dossier-card" aria-labelledby="interests-heading">
+          <div class="flex items-baseline justify-between mb-4 pb-3 border-b border-black/15 dark:border-white/15">
+            <h2 id="interests-heading" class="font-display text-xl font-bold m-0">
+              04. Personal Interests
+            </h2>
+            <span class="font-mono-tabular text-xs" style="color: var(--accent-orange);">Creative Life</span>
+          </div>
+          <p
+           
+            data-editable-key="interests"
+            data-multiline="true"
+            class="text-base leading-relaxed m-0"
+            style="color: var(--ink-charcoal);"
+          >
+            Drawing, Dancing, Watching Series, Exploring new activities and places, Learning new things
+          </p>
+        </section>
+
+        <!-- Card 5: Strengths -->
+        <section class="dossier-card" aria-labelledby="strengths-heading">
+          <div class="flex items-baseline justify-between mb-4 pb-3 border-b border-black/15 dark:border-white/15">
+            <h2 id="strengths-heading" class="font-display text-xl font-bold m-0">
+              05. Strengths
+            </h2>
+            <span class="font-mono-tabular text-xs" style="color: var(--accent-orange);">Core Attributes</span>
+          </div>
+          <p
+           
+            data-editable-key="strengths"
+            data-multiline="true"
+            class="text-base leading-relaxed m-0"
+            style="color: var(--ink-charcoal);"
+          >
+            Communication, Confident Speaker,Quick learner, Leadership Skills, Adaptability, Problem Solving, Creativity
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="editorial-container">
+        <div class="footer-grid">
+          <div>
+            <div class="font-display text-2xl font-bold mb-2">Revathi UB</div>
+            <p class="text-sm max-w-md m-0" style="color: rgba(250, 246, 240, 0.78);">
+              K R Pete Town, Mandya District, Karnataka · B.E. CSE at Rajeev Institute of Technology, Hassan.
+            </p>
+          </div>
+          <div>
+            <h4 class="footer-heading">Direct Contact</h4>
+            <p class="text-sm m-0">
+              <a href="mailto:revathiub05@gmail.com" class="footer-link">revathiub05@gmail.com</a>
+            </p>
+          </div>
+          <div>
+            <h4 class="footer-heading">Navigation</h4>
+            <div class="flex gap-5 text-sm">
+              <a href="index.html" class="footer-link">Home</a>
+              <a href="resume.html" class="footer-link">Resume</a>
+              <a href="biodata.html" class="footer-link">Bio-data</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 Revathi UB</span>
+          <span>Personal Bio-data </span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/scripts/biodata.ts"></script>
+  </body>
+</html>

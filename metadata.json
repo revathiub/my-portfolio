@@ -1,0 +1,6 @@
+{
+  "name": "Revathi UB — Digital Identity & Portfolio",
+  "description": "Personal digital identity magazine, editorial resume, and structured bio-data for Revathi UB, B.E. Computer Science & Engineering student at Rajeev Institute of Technology, Hassan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
